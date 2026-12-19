@@ -4,3 +4,6 @@ public
 .env*
 .firebase
 *.log
+
+Dockerfile
+.dockerignore
